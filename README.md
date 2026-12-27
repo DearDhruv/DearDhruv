@@ -126,7 +126,7 @@ Clean Architecture · MVI · MVVM · Modularization
 ## 📊 GitHub at a Glance
 
 <p align="center">
-  <img src="https://ghstats.dev/api/card?username=DearDhruv&amp;theme=transparent" alt="DearDhruv GitHub Stats" />
+  <img src="./assets/github-stats.svg" width="100%" alt="DearDhruv GitHub Stats">
 </p>
 
 <p align="center">

@@ -21,6 +21,7 @@ def test_xml_validity():
         'assets/open-store-showcase.svg',
         'assets/veloci-hue-showcase.svg',
         'assets/ai-playground-showcase.svg',
+        'assets/github-stats.svg',
         'assets/divider.svg',
         'assets/profile-hero.svg',
         'assets/play-console/header-image-4096x2304.svg',
@@ -117,6 +118,10 @@ def test_markdown_and_links():
     assert 'deardhruv.com/other/ai-playground/' in readme
     assert 'com.deardhruv.openstore' in readme
     print(" PASS: All 3 active application IDs & distribution links verified")
+
+    # Ensure broken third-party ghstats.dev card is not used
+    assert 'ghstats.dev' not in readme, "Broken ghstats.dev URL still present in README"
+    print(" PASS: No broken ghstats.dev stats URL in README")
 
     # Verify version touchpoints
     assert 'v0.1.9' in readme, "Missing v0.1.9 in README"
