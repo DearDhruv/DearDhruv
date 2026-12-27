@@ -132,7 +132,7 @@
     <!-- Mission Statement / Subtitle -->
     <g transform="translate(0, 370)">
       <text x="0" y="0" class="font-sans" font-size="44" font-weight="600" fill="#E2E8F0" letter-spacing="0.5">Architecting Fluid Multiplatform Apps, Modern Compose &amp; On-Device AI</text>
-      <text x="0" y="60" class="font-sans" font-size="34" font-weight="400" fill="#94A3B8" letter-spacing="0.5">~15 Years of Platform Craft · Adaptive UI Across Mobile, Foldables &amp; Android TV · GDG Speaker</text>
+      <text x="0" y="60" class="font-sans" font-size="34" font-weight="400" fill="#94A3B8" letter-spacing="0.5">15+ Years of Platform Craft · Adaptive UI Across Mobile, Foldables &amp; Android TV · GDG Speaker</text>
     </g>
   </g>
 
@@ -234,7 +234,7 @@
         <circle cx="170" cy="24" r="14" fill="#FFD740" opacity="0.8" />
         <path d="M 0 34 Q 50 18 100 28 T 212 24 L 212 48 L 0 48 Z" fill="#2d124d" opacity="0.85" />
         <path d="M 0 40 Q 60 28 120 36 T 212 34 L 212 48 L 0 48 Z" fill="#0c071e" />
-        <text x="12" y="30" class="font-mono" font-size="10" font-weight="800" fill="#00E5FF">FLUX.1 · 1.58-bit DiT</text>
+        <text x="12" y="30" class="font-mono" font-size="10" font-weight="800" fill="#00E5FF">FLUX.2 · 1.58-bit DiT</text>
       </g>
     </g>
 
@@ -250,7 +250,7 @@
       <text x="357" y="26" class="font-sans" font-size="18" font-weight="700" fill="#E2E8F0" text-anchor="middle">Diffusion</text>
 
       <rect x="438" y="0" width="170" height="42" rx="10" fill="rgba(0, 229, 255, 0.15)" stroke="#00E5FF" stroke-width="1.5" />
-      <text x="523" y="26" class="font-sans" font-size="18" font-weight="800" fill="#00E5FF" text-anchor="middle">100% Offline</text>
+      <text x="523" y="26" class="font-sans" font-size="18" font-weight="800" fill="#00E5FF" text-anchor="middle">Local-First</text>
     </g>
   </g>
 
@@ -310,7 +310,7 @@
       <text x="432" y="26" class="font-sans" font-size="18" font-weight="800" fill="#38BDF8" text-anchor="middle">10-Foot Focus UI</text>
 
       <rect x="538" y="0" width="150" height="42" rx="10" fill="#1e293b" />
-      <text x="613" y="26" class="font-sans" font-size="18" font-weight="700" fill="#E2E8F0" text-anchor="middle">Zero Tracking</text>
+      <text x="613" y="26" class="font-sans" font-size="18" font-weight="700" fill="#E2E8F0" text-anchor="middle">Ad-Free</text>
     </g>
   </g>
 

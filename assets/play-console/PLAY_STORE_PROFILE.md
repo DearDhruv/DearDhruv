@@ -10,8 +10,8 @@ This directory contains the production-ready branding assets and promotional cop
 |---|---|---|---|---|---|---|
 | **Developer Icon** | `PNG` | `512 × 512 px` | 24-bit RGB (no alpha) | **167.4 KB** (171,417 B) | Up to 1 MB | **Ready for upload** |
 | **Developer Icon** | `JPEG` | `512 × 512 px` | 24-bit RGB | **41.7 KB** (42,658 B) | Up to 1 MB | **Alternative upload** |
-| **Header Image** | `PNG` | `4096 × 2304 px` | 24-bit RGB (no alpha) | **844.9 KB** (865,136 B) | Up to 1 MB | **Ready for upload** |
-| **Header Image** | `JPEG` | `4096 × 2304 px` | 24-bit RGB | **665.5 KB** (681,489 B) | Up to 1 MB | **Alternative upload** |
+| **Header Image** | `PNG` | `4096 × 2304 px` | 24-bit RGB (no alpha) | **843.5 KB** (863,717 B) | Up to 1 MB | **Ready for upload** |
+| **Header Image** | `JPEG` | `4096 × 2304 px` | 24-bit RGB | **664.0 KB** (679,913 B) | Up to 1 MB | **Alternative upload** |
 | **Developer Icon Source** | `SVG` | Vector (`512 × 512`) | Vector definitions | **7.0 KB** | Source | Editable |
 | **Header Image Source** | `SVG` | Vector (`4096 × 2304`) | Vector definitions | **20.9 KB** | Source | Editable |
 
@@ -26,8 +26,8 @@ All raster files are strictly non-transparent, 24-bit RGB (PNG `IHDR` color type
 - **Character count:** **139 / 140 characters** (Strictly verified)
 
 ### Alternative Options
-- **Option B (Focus on Craft & Architecture - 137 chars):**  
-  `Android Artist: 15 years of craft architecting fluid Kotlin Multiplatform apps, on-device AI runtimes & adaptive UI across Mobile and TV.`
+- **Option B (Focus on Craft & Architecture - 138 chars):**  
+  `Android Artist: 15+ years of craft architecting fluid Kotlin Multiplatform apps, on-device AI runtimes & adaptive UI across Mobile and TV.`
 - **Option C (Punchy & Direct - 129 chars):**  
   `Android Artist crafting fluid native apps, on-device AI runtimes, and adaptive experiences across Mobile, Foldables & Android TV.`
 - **Option D (Lead & Games - 134 chars):**  
@@ -69,10 +69,10 @@ Google Play Console allows you to add translations for your promotional text to 
 - **Background:** Solid deep space slate (`#070B14`), 100% opaque without alpha channel.
 
 ### 2. Header Image (`4096 × 2304 px`, 16:9)
-- **Visual Story:** Showcases the DearDhruv brand and the three live Google Play apps:
-  1. **VelociHue:** Color Match Arcade (KMP × Compose Multiplatform arcade game with 2.2× Overdrive surge, zero-allocation 120 FPS engine & Android TV support).
-  2. **AI Playground:** Offline LLM AI (100% private on-device LLM chat & diffusion synthesis powered by llama.cpp v0.8.0, LiteRT-LM & Apple MLX Metal).
-  3. **Open Store:** TV Apps & Launcher (Fast Android TV app launcher, favorites shelf, real-time storage health dashboard & Play Store gateway).
+- **Visual Story:** Showcases the DearDhruv brand and the three flagship apps:
+  1. **VelociHue:** Color Match Arcade (KMP × Compose Multiplatform arcade game v0.1.9 Stable / v0.1.10 prepared, 2.2× Overdrive surge, 120 FPS engine, offline play & Android TV support — live on Google Play).
+  2. **AI Playground:** On-Device AI (Local Core rebrand `com.deardhruv.aiplayground` v1.0.0, 18+, on-device LLM chat, vision & curated diffusion powered by llama.cpp v1.2.0, LiteRT 2.5 / LiteRT-LM 0.21 & Apple MLX Metal — distributed via Firebase App Distribution; not on Google Play).
+  3. **Open Store:** TV Apps & Launcher (Ad-free Android TV launcher v1.0.8 Build 15 on `tv:internal` / v1.0.7 on `tv:production`, reorderable favorites shelf, native Compose legal reader, 250 tests & Play Store gateway — live on Google Play).
 - **Safe Zone Alignment:**
   - **Lower 25% Safe Zone:** The lower portion contains atmospheric space and subtle baseline guides, preventing overlap from the circular developer icon and name overlaid by the Play Console UI.
   - **Upper 12% Safe Zone:** Leaves breathing room for system status bars and navigation affordances on mobile devices.
