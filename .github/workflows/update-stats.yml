@@ -1,0 +1,49 @@
+name: Update GitHub Stats SVG
+
+on:
+  schedule:
+    # Runs daily at 03:17 UTC
+    - cron: '17 3 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-github-stats
+  cancel-in-progress: true
+
+jobs:
+  update-stats:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Generate stats SVG
+        env:
+          # Uses optional STATS_TOKEN (fine-grained PAT) to include private contributions
+          # if configured; otherwise falls back to the built-in github.token automatically.
+          GITHUB_TOKEN: ${{ secrets.STATS_TOKEN || github.token }}
+          GITHUB_USERNAME: DearDhruv
+        run: python3 tools/generate_github_stats.py
+
+      - name: Validate generated SVG XML
+        run: python3 -c "import xml.etree.ElementTree as ET; ET.parse('assets/github-stats.svg')"
+
+      - name: Commit updated stats if changed
+        run: |
+          if git diff --quiet assets/github-stats.svg README.md; then
+            echo "No stats changes to commit."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/github-stats.svg README.md
+          git commit -m "chore(stats): update GitHub stats SVG"
+          git push

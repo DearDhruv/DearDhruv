@@ -1,0 +1,180 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 220" width="100%" height="220" role="img" aria-label="DearDhruv GitHub Statistics">
+  <title>DearDhruv GitHub Statistics</title>
+  <defs>
+    <linearGradient id="statsTitleGradLight" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0f172a" />
+      <stop offset="55%" stop-color="#4338ca" />
+      <stop offset="100%" stop-color="#0891b2" />
+    </linearGradient>
+    <linearGradient id="statsTitleGradDark" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00E5FF" />
+      <stop offset="50%" stop-color="#7F52FF" />
+      <stop offset="100%" stop-color="#00E676" />
+    </linearGradient>
+    <clipPath id="langBarClip">
+      <rect x="0" y="0" width="256" height="10" rx="5" />
+    </clipPath>
+    <filter id="shadow-stats" x="-5%" y="-10%" width="110%" height="125%">
+      <feDropShadow dx="0" dy="6" stdDeviation="6" flood-opacity="0.08" flood-color="#000" />
+    </filter>
+  </defs>
+
+  <style>
+    .font-sans {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+    }
+    .font-mono {
+      font-family: ui-monospace, SFMono-Regular, SF Mono, Menlo, Monaco, Consolas, monospace;
+    }
+
+    /* Light Theme (Default) */
+    .card-bg { fill: #ffffff; stroke: #e1e4e8; stroke-width: 1; }
+    .eyebrow { fill: #7F52FF; font-weight: 700; font-size: 10.5px; letter-spacing: 1.8px; }
+    .title { fill: url(#statsTitleGradLight); font-weight: 800; font-size: 18px; }
+    .stat-tile { fill: #f6f8fa; stroke: #e1e4e8; stroke-width: 1; }
+    .stat-label { fill: #57606a; font-weight: 700; font-size: 8.5px; letter-spacing: 0.7px; }
+    .stat-value { fill: #0f172a; font-weight: 800; font-size: 19px; }
+    .divider { stroke: #e1e4e8; stroke-width: 1; }
+    .panel-heading { fill: #0f172a; font-weight: 700; font-size: 12px; }
+    .bar-track { fill: #eaeef2; }
+    .lang-name { fill: #24292f; font-weight: 600; font-size: 11px; }
+    .lang-pct { fill: #57606a; font-size: 10px; }
+    .footer { fill: #6e7781; font-size: 9.5px; }
+    .accent-contrib { fill: #00C853; }
+    .accent-star { fill: #D97706; }
+    .accent-repo { fill: #1468E5; }
+    .accent-user { fill: #7F52FF; }
+    .accent-pr { fill: #0891B2; }
+    .accent-issue { fill: #64748B; }
+
+    /* Dark Theme Overrides */
+    @media (prefers-color-scheme: dark) {
+      .card-bg { fill: #0d1117; stroke: #30363d; }
+      .eyebrow { fill: #c4b5fd; }
+      .title { fill: url(#statsTitleGradDark); }
+      .stat-tile { fill: #161b22; stroke: #30363d; }
+      .stat-label { fill: #8b949e; }
+      .stat-value { fill: #f0f6fc; }
+      .divider { stroke: #21262d; }
+      .panel-heading { fill: #f0f6fc; }
+      .bar-track { fill: #21262d; }
+      .lang-name { fill: #c9d1d9; }
+      .lang-pct { fill: #8b949e; }
+      .footer { fill: #6e7781; }
+      .accent-contrib { fill: #00E676; }
+      .accent-star { fill: #FFD740; }
+      .accent-repo { fill: #37D5FF; }
+      .accent-user { fill: #A97BFF; }
+      .accent-pr { fill: #00E5FF; }
+      .accent-issue { fill: #94A3B8; }
+    }
+  </style>
+
+  <!-- Background Card -->
+  <rect x="2" y="2" width="796" height="216" rx="16" class="card-bg" filter="url(#shadow-stats)" />
+
+  <!-- Header Row -->
+  <g transform="translate(42, 34)">
+    <text x="0" y="0" class="font-sans eyebrow">GITHUB ACTIVITY · @DearDhruv</text>
+    <text x="728" y="0" class="font-mono footer" text-anchor="end">Updated 2026-12-27</text>
+  </g>
+
+  <!-- Left Column: 3x2 Metrics Grid -->
+  <g transform="translate(42, 54)">
+      <g transform="translate(0, 0)">
+        <rect x="0" y="0" width="136" height="56" rx="10" class="stat-tile" />
+        <circle cx="14" cy="18" r="3.5" class="accent-contrib" />
+        <text x="23" y="21" class="font-sans stat-label">CONTRIBUTIONS</text>
+        <text x="12" y="45" class="font-sans stat-value">5,933</text>
+      </g>
+      <g transform="translate(148, 0)">
+        <rect x="0" y="0" width="136" height="56" rx="10" class="stat-tile" />
+        <circle cx="14" cy="18" r="3.5" class="accent-star" />
+        <text x="23" y="21" class="font-sans stat-label">TOTAL STARS</text>
+        <text x="12" y="45" class="font-sans stat-value">34</text>
+      </g>
+      <g transform="translate(296, 0)">
+        <rect x="0" y="0" width="136" height="56" rx="10" class="stat-tile" />
+        <circle cx="14" cy="18" r="3.5" class="accent-repo" />
+        <text x="23" y="21" class="font-sans stat-label">PUBLIC REPOS</text>
+        <text x="12" y="45" class="font-sans stat-value">34</text>
+      </g>
+      <g transform="translate(0, 68)">
+        <rect x="0" y="0" width="136" height="56" rx="10" class="stat-tile" />
+        <circle cx="14" cy="18" r="3.5" class="accent-user" />
+        <text x="23" y="21" class="font-sans stat-label">FOLLOWERS</text>
+        <text x="12" y="45" class="font-sans stat-value">55</text>
+      </g>
+      <g transform="translate(148, 68)">
+        <rect x="0" y="0" width="136" height="56" rx="10" class="stat-tile" />
+        <circle cx="14" cy="18" r="3.5" class="accent-pr" />
+        <text x="23" y="21" class="font-sans stat-label">PULL REQUESTS</text>
+        <text x="12" y="45" class="font-sans stat-value">144</text>
+      </g>
+      <g transform="translate(296, 68)">
+        <rect x="0" y="0" width="136" height="56" rx="10" class="stat-tile" />
+        <circle cx="14" cy="18" r="3.5" class="accent-issue" />
+        <text x="23" y="21" class="font-sans stat-label">ISSUES OPENED</text>
+        <text x="12" y="45" class="font-sans stat-value">12</text>
+      </g>
+  </g>
+
+  <!-- Vertical Column Separator -->
+  <line x1="496" y1="54" x2="496" y2="178" class="divider" />
+
+  <!-- Right Column: Top Languages -->
+  <g transform="translate(514, 62)">
+    <text x="0" y="0" class="font-sans panel-heading">Top Languages</text>
+    <text x="256" y="0" class="font-mono footer" text-anchor="end">Public repos</text>
+
+    <!-- Stacked Language Bar -->
+    <g transform="translate(0, 14)">
+      <rect x="0" y="0" width="256" height="10" rx="5" class="bar-track" />
+      <g clip-path="url(#langBarClip)">
+          <rect x="0.00" y="0" width="88.80" height="10" fill="#b07219" />
+          <rect x="88.80" y="0" width="54.28" height="10" fill="#f1e05a" />
+          <rect x="143.07" y="0" width="37.54" height="10" fill="#A97BFF" />
+          <rect x="180.61" y="0" width="29.81" height="10" fill="#3572A5" />
+          <rect x="210.42" y="0" width="24.06" height="10" fill="#ff5a03" />
+          <rect x="234.48" y="0" width="21.52" height="10" fill="#e34c26" />
+      </g>
+    </g>
+
+    <!-- 2-Column Legend -->
+    <g transform="translate(0, 52)">
+        <g transform="translate(0, 0)">
+          <circle cx="5" cy="-3.5" r="4" fill="#b07219" />
+          <text x="15" y="0" class="font-sans lang-name">Java</text>
+          <text x="122" y="0" class="font-mono lang-pct" text-anchor="end">31.8%</text>
+        </g>
+        <g transform="translate(134, 0)">
+          <circle cx="5" cy="-3.5" r="4" fill="#f1e05a" />
+          <text x="15" y="0" class="font-sans lang-name">JavaScript</text>
+          <text x="122" y="0" class="font-mono lang-pct" text-anchor="end">19.4%</text>
+        </g>
+        <g transform="translate(0, 24)">
+          <circle cx="5" cy="-3.5" r="4" fill="#A97BFF" />
+          <text x="15" y="0" class="font-sans lang-name">Kotlin</text>
+          <text x="122" y="0" class="font-mono lang-pct" text-anchor="end">13.4%</text>
+        </g>
+        <g transform="translate(134, 24)">
+          <circle cx="5" cy="-3.5" r="4" fill="#3572A5" />
+          <text x="15" y="0" class="font-sans lang-name">Python</text>
+          <text x="122" y="0" class="font-mono lang-pct" text-anchor="end">10.7%</text>
+        </g>
+        <g transform="translate(0, 48)">
+          <circle cx="5" cy="-3.5" r="4" fill="#ff5a03" />
+          <text x="15" y="0" class="font-sans lang-name">Astro</text>
+          <text x="122" y="0" class="font-mono lang-pct" text-anchor="end">8.6%</text>
+        </g>
+        <g transform="translate(134, 48)">
+          <circle cx="5" cy="-3.5" r="4" fill="#e34c26" />
+          <text x="15" y="0" class="font-sans lang-name">HTML</text>
+          <text x="122" y="0" class="font-mono lang-pct" text-anchor="end">7.7%</text>
+        </g>
+    </g>
+  </g>
+
+  <!-- Footer -->
+  <text x="42" y="200" class="font-mono footer">Contributions cover the last 12 months · Self-hosted SVG refreshed daily via GitHub Actions</text>
+</svg>
