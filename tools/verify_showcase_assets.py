@@ -111,16 +111,17 @@ def test_markdown_and_links():
             assert os.path.exists(full_path), f"README links missing local image: {clean_path}"
             print(f" PASS: Verified local image asset {clean_path}")
 
-    # Verify store URLs
+    # Verify store & distribution URLs / application IDs
     assert 'com.deardhruv.velocihue' in readme
-    assert 'com.deardhruv.llmplayground' in readme
+    assert 'com.deardhruv.aiplayground' in readme
+    assert 'deardhruv.com/other/ai-playground/' in readme
     assert 'com.deardhruv.openstore' in readme
-    print(" PASS: All 3 Google Play application IDs verified")
+    print(" PASS: All 3 active application IDs & distribution links verified")
 
     # Verify version touchpoints
-    assert 'v0.1.8' in readme, "Missing v0.1.8 in README"
-    assert 'v1.7.7' in readme, "Missing v1.7.7 in README"
-    assert 'v1.0.7' in readme, "Missing v1.0.7 in README"
+    assert 'v0.1.9' in readme, "Missing v0.1.9 in README"
+    assert 'v1.0.0' in readme, "Missing v1.0.0 in README"
+    assert 'v1.0.8' in readme, "Missing v1.0.8 in README"
     print(" PASS: All 3 active release milestones explicitly documented in README")
 
 def main():

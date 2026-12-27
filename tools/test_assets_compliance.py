@@ -53,7 +53,7 @@ def test_jpeg_compliance(path, expected_w, expected_h, max_bytes=1048576):
 def test_promotional_text_compliance():
     promo_texts = {
         "Default English": "Android Artist crafting high-performance native apps, on-device AI runtimes & adaptive experiences across Mobile, Foldables and Android TV.",
-        "Option B": "Android Artist: 15 years of craft architecting fluid Kotlin Multiplatform apps, on-device AI runtimes & adaptive UI across Mobile and TV.",
+        "Option B": "Android Artist: 15+ years of craft architecting fluid Kotlin Multiplatform apps, on-device AI runtimes & adaptive UI across Mobile and TV.",
         "Option C": "Android Artist crafting fluid native apps, on-device AI runtimes, and adaptive experiences across Mobile, Foldables & Android TV.",
         "Option D": "Lead Android Engineer & Android Artist. Crafting high-performance native apps, on-device AI & arcade experiences across Mobile and TV.",
         "Spanish": "Android Artist creando apps nativas de alto rendimiento, IA en dispositivo y diseño adaptativo para Móviles, Plegables y Android TV.",

@@ -90,21 +90,21 @@
   <!-- Left Content Column -->
   <g transform="translate(42, 0)">
     <!-- Category -->
-    <text x="0" y="44" class="font-sans text-category">FEATURED PROJECT · ON-DEVICE AI</text>
+    <text x="0" y="44" class="font-sans text-category">FEATURED PROJECT · ON-DEVICE AI · v1.0.0</text>
     
     <!-- Title -->
     <text x="0" y="80" class="font-sans text-title">AI Playground</text>
     
     <!-- Description with generous line-height and comfortable margins -->
-    <text x="0" y="114" class="font-sans text-desc">Offline on-device LLM chat &amp; diffusion synthesis on mobile.</text>
-    <text x="0" y="136" class="font-sans text-desc">llama.cpp v0.8.0 with Vulkan GPU, LiteRT-LM &amp; Apple MLX Metal.</text>
+    <text x="0" y="114" class="font-sans text-desc">Local Core on-device LLM chat, vision &amp; image studio (18+).</text>
+    <text x="0" y="136" class="font-sans text-desc">llama.cpp v1.2.0, LiteRT 2.5 / LM 0.21 &amp; Apple MLX Metal.</text>
 
     <!-- Badges Row (Total width 443px, leaves 85px before x=528) -->
     <g transform="translate(0, 166)">
-      <!-- Google Play Badge -->
+      <!-- Firebase App Distribution Badge -->
       <g>
         <rect x="0" y="-12" width="105" height="22" rx="6" class="store-badge" />
-        <text x="52.5" y="3" class="font-sans store-text" text-anchor="middle">▶ Google Play</text>
+        <text x="52.5" y="3" class="font-sans store-text" text-anchor="middle">🔥 Firebase Dist.</text>
       </g>
       <!-- KMP × CMP Badge -->
       <g transform="translate(113, 0)">
@@ -223,7 +223,7 @@
         
         <!-- Privacy Telemetry Badge -->
         <g transform="translate(0, 46)">
-          <text x="0" y="8" class="font-mono code-muted" font-size="5.8">🔒 100% On-Device · Zero Cloud</text>
+          <text x="0" y="8" class="font-mono code-muted" font-size="5.8">🔒 Local-First · 18+ · Guard</text>
         </g>
       </g>
     </g>
