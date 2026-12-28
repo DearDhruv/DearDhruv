@@ -71,7 +71,7 @@ Google Play Console allows you to add translations for your promotional text to 
 ### 2. Header Image (`4096 × 2304 px`, 16:9)
 - **Visual Story:** Showcases the DearDhruv brand and the three flagship apps:
   1. **VelociHue:** Color Match Arcade (KMP × Compose Multiplatform arcade game v0.1.9 Stable / v0.1.10 prepared, 2.2× Overdrive surge, 120 FPS engine, offline play & Android TV support — live on Google Play).
-  2. **AI Playground:** On-Device AI (Local Core rebrand `com.deardhruv.aiplayground` v1.0.0, 18+, on-device LLM chat, vision & curated diffusion powered by llama.cpp v1.2.0, LiteRT 2.5 / LiteRT-LM 0.21 & Apple MLX Metal — distributed via Firebase App Distribution; not on Google Play).
+  2. **AI Playground:** On-Device AI (Local Core rebrand `com.deardhruv.aiplayground` v1.0.0, 18+, on-device LLM chat, vision & curated diffusion powered by llama.cpp v1.2.0, LiteRT 2.5 / LiteRT-LM 0.21 & Apple MLX Metal — distributed via [Firebase App Distribution](https://appdistribution.firebase.dev/i/a2446262425ddbc3); no longer available on Google Play).
   3. **Open Store:** TV Apps & Launcher (Ad-free Android TV launcher v1.0.8 Build 15 on `tv:internal` / v1.0.7 on `tv:production`, reorderable favorites shelf, native Compose legal reader, 250 tests & Play Store gateway — live on Google Play).
 - **Safe Zone Alignment:**
   - **Lower 25% Safe Zone:** The lower portion contains atmospheric space and subtle baseline guides, preventing overlap from the circular developer icon and name overlaid by the Play Console UI.

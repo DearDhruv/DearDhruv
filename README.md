@@ -71,15 +71,15 @@ Clean Architecture · MVI · MVVM · Modularization
 <br>
 
 <p align="center">
-  <a href="https://deardhruv.com/other/ai-playground/" target="_blank" rel="noopener noreferrer">
+  <a href="https://appdistribution.firebase.dev/i/a2446262425ddbc3" target="_blank" rel="noopener noreferrer">
     <img src="./assets/ai-playground-showcase.svg" width="100%" alt="AI Playground: On-Device AI - Local Core rebrand (v1.0.0 on Firebase App Distribution, 18+) powered by llama.cpp v1.2.0, LiteRT 2.5 / LiteRT-LM 0.21 & Apple MLX">
   </a>
 </p>
 
-### 🧠 [AI Playground: On-Device AI](https://deardhruv.com/other/ai-playground/)
+### 🧠 [AI Playground: On-Device AI](https://appdistribution.firebase.dev/i/a2446262425ddbc3)
 *Local-first, on-device multimodal AI workstation — **"Local Core" rebrand** (`com.deardhruv.aiplayground`, **18+** only) running open-source LLMs, vision, and curated diffusion models directly on mobile silicon (`v1.0.0` released via **Firebase App Distribution** · `v1.0.1` in dev).*
 
-> **Distribution Note:** Android builds (`v1.0.0` / `261227002`, ~102 MB R8-minified APK) are distributed via **Firebase App Distribution** (`ai-playground-deardhruv`) and managed directly from [deardhruv.com/other/ai-playground/](https://deardhruv.com/other/ai-playground/) (no longer on Google Play following the November 2026 suspension of `com.deardhruv.llmplayground`). iOS (`18.2+`) is in active development.
+> **Distribution (18+):** Install Android builds (`v1.0.0` / `261227002`, ~102 MB R8-minified APK) via the [Firebase App Distribution invite](https://appdistribution.firebase.dev/i/a2446262425ddbc3) (`ai-playground-deardhruv`). Release hub & legal docs: [deardhruv.com/other/ai-playground/](https://deardhruv.com/other/ai-playground/). No longer available on Google Play. iOS (`18.2+`) is in active development.
 
 - **Multi-Engine Neural Runtimes**: Powered by `llama.cpp v1.2.0` (`b13368`, GGML `v1.3.0`) with ARM KleidiAI & NEON 4×4 kernels, dynamic Vulkan/OpenCL GPU routing, defensive `fork()` crash-isolation sandbox (3000ms watchdog), Google AI Edge `LiteRT 2.5.0` (`litert-ynnpack`) / `LiteRT-LM 0.21.0`, `stable-diffusion.cpp`, and Apple `MLX Swift` (`mlx-swift-lm` `2.31.3`) Metal GPU.
 - **Curated Image Studio & Provenance**: Local text-to-image synthesis restricted to curated SFW models (SD-Turbo, SD3 Medium, Bonsai Image Ternary 4B / FLUX.2-klein) with fail-closed dual pixel classifiers, visible `"AI Generated"` corner mark, and PNG/IPTC provenance metadata.
