@@ -115,7 +115,9 @@ def test_markdown_and_links():
     # Verify store & distribution URLs / application IDs
     assert 'com.deardhruv.velocihue' in readme
     assert 'com.deardhruv.aiplayground' in readme
+    assert 'https://appdistribution.firebase.dev/i/a2446262425ddbc3' in readme
     assert 'deardhruv.com/other/ai-playground/' in readme
+    assert 'com.deardhruv.llmplayground' not in readme, "Retired Play Store package ID still in README"
     assert 'com.deardhruv.openstore' in readme
     print(" PASS: All 3 active application IDs & distribution links verified")
 
