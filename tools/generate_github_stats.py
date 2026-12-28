@@ -45,13 +45,13 @@ query($login: String!, $cursor: String) {
       first: 100
       after: $cursor
       ownerAffiliations: OWNER
-      isFork: false
       privacy: PUBLIC
       orderBy: { field: UPDATED_AT, direction: DESC }
     ) {
       pageInfo { hasNextPage endCursor }
       nodes {
         name
+        isFork
         stargazerCount
         forkCount
         languages(first: 10, orderBy: { field: SIZE, direction: DESC }) {
@@ -113,6 +113,8 @@ def fetch_stats(token: str, username: str) -> dict:
 
     lang_totals: dict[str, tuple[int, str]] = {}
     for repo in repos:
+        if repo.get('isFork'):
+            continue
         for edge in repo['languages']['edges']:
             name = edge['node']['name']
             color = edge['node']['color'] or '#8b949e'
@@ -336,6 +338,20 @@ def sync_readme_public_repos(public_repos: int) -> None:
             f.write(updated)
 
 
+def read_previous_contributions() -> int | None:
+    if not os.path.exists(OUTPUT_SVG):
+        return None
+    with open(OUTPUT_SVG, 'r', encoding='utf-8') as f:
+        svg = f.read()
+    match = re.search(
+        r'>CONTRIBUTIONS</text>\s*<text[^>]*class="[^"]*stat-value[^"]*"[^>]*>([\d,]+)</text>',
+        svg,
+    )
+    if not match:
+        return None
+    return int(match.group(1).replace(',', ''))
+
+
 def main() -> int:
     token = os.environ.get('GITHUB_TOKEN') or os.environ.get('GH_TOKEN')
     if not token:
@@ -343,6 +359,22 @@ def main() -> int:
         return 1
 
     stats = fetch_stats(token, USERNAME)
+
+    has_stats_token = os.environ.get('HAS_STATS_TOKEN', 'true').lower() == 'true'
+    prev_contrib = read_previous_contributions()
+    if (
+        not has_stats_token
+        and stats['restricted_1y'] == 0
+        and prev_contrib is not None
+        and prev_contrib > stats['contributions_1y']
+    ):
+        print(
+            f"NOTE: STATS_TOKEN not set; preserving previous CONTRIBUTIONS total "
+            f"({prev_contrib:,} vs public-only {stats['contributions_1y']:,}). "
+            f"Add a read-only STATS_TOKEN secret to keep private contributions updated daily."
+        )
+        stats['contributions_1y'] = prev_contrib
+
     svg = render_svg(stats)
 
     os.makedirs(os.path.dirname(OUTPUT_SVG), exist_ok=True)

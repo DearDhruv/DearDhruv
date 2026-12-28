@@ -30,6 +30,7 @@ jobs:
           # Uses optional STATS_TOKEN (fine-grained PAT) to include private contributions
           # if configured; otherwise falls back to the built-in github.token automatically.
           GITHUB_TOKEN: ${{ secrets.STATS_TOKEN || github.token }}
+          HAS_STATS_TOKEN: ${{ secrets.STATS_TOKEN != '' }}
           GITHUB_USERNAME: DearDhruv
         run: python3 tools/generate_github_stats.py
 
