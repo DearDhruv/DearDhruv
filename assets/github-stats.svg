@@ -85,7 +85,7 @@
         <rect x="0" y="0" width="136" height="56" rx="10" class="stat-tile" />
         <circle cx="14" cy="18" r="3.5" class="accent-contrib" />
         <text x="23" y="21" class="font-sans stat-label">CONTRIBUTIONS</text>
-        <text x="12" y="45" class="font-sans stat-value">5,938</text>
+        <text x="12" y="45" class="font-sans stat-value">5,941</text>
       </g>
       <g transform="translate(148, 0)">
         <rect x="0" y="0" width="136" height="56" rx="10" class="stat-tile" />
@@ -109,7 +109,7 @@
         <rect x="0" y="0" width="136" height="56" rx="10" class="stat-tile" />
         <circle cx="14" cy="18" r="3.5" class="accent-pr" />
         <text x="23" y="21" class="font-sans stat-label">PULL REQUESTS</text>
-        <text x="12" y="45" class="font-sans stat-value">145</text>
+        <text x="12" y="45" class="font-sans stat-value">50</text>
       </g>
       <g transform="translate(296, 68)">
         <rect x="0" y="0" width="136" height="56" rx="10" class="stat-tile" />
