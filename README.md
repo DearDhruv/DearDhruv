@@ -130,12 +130,6 @@ Clean Architecture · MVI · MVVM · Modularization
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/github/followers/DearDhruv?style=for-the-badge&logo=github&logoColor=white&color=0e75b6&label=Followers" alt="Followers">
-  <img src="https://img.shields.io/github/stars/DearDhruv?affiliations=OWNER&style=for-the-badge&logo=github&logoColor=white&color=FFCA28&label=Stars" alt="Stars">
-  <img src="https://img.shields.io/badge/Public_Repos-34-2C8EBB?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Public Repos">
-</p>
-
-<p align="center">
   <img src="./assets/divider.svg" width="100%">
 </p>
 
