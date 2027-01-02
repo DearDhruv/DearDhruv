@@ -93,14 +93,14 @@
   <!-- Left Content Column -->
   <g transform="translate(42, 0)">
     <!-- Category -->
-    <text x="0" y="44" class="font-sans text-category">FEATURED PROJECT · KMP ARCADE · v0.1.9</text>
+    <text x="0" y="44" class="font-sans text-category">FEATURED PROJECT · KMP ARCADE · v0.1.13</text>
     
     <!-- Title -->
     <text x="0" y="80" class="font-sans text-title">Veloci Hue</text>
     
     <!-- Description with generous line-height and comfortable margins -->
     <text x="0" y="114" class="font-sans text-desc">High-speed neon color reflex arcade with 2.2× Overdrive surge.</text>
-    <text x="0" y="136" class="font-sans text-desc">120 FPS KMP engine, offline play, TV D-pad &amp; 29 achievements.</text>
+    <text x="0" y="136" class="font-sans text-desc">120 FPS KMP engine, 3 arenas, TV D-pad &amp; 29 achievements.</text>
 
     <!-- Badges Row (Total width 427px, leaves 100px before x=528) -->
     <g transform="translate(0, 166)">

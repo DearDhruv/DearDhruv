@@ -20,7 +20,7 @@ I've been building for Android for **15+ years** — long enough to have started
 
 As **Lead Android Engineer at IMPACT Commerce**, I focus on software that holds up against real hardware constraints: clean architecture that keeps teams shipping with confidence, adaptive experiences across phones, foldables, and 10-foot TV displays, retail POS peripheral integrations, and **on-device AI runtimes** running directly on consumer silicon.
 
-Outside of day-to-day engineering, I mentor teams, speak at **GDG DevFests** on modern Android architecture, write deep-dive engineering logs (including the 6-part [*Beyond the Model*](https://deardhruv.com/posts/ai_playground_series/) series), and treat mobile engineering as both a science and a creative craft — an *Android Artist*.
+Outside of day-to-day engineering, I mentor teams, speak at **GDG DevFests** on modern Android architecture, write deep-dive engineering logs (including the 9-part [*Beyond the Model*](https://deardhruv.com/posts/ai_playground_series/) series), and treat mobile engineering as both a science and a creative craft — an *Android Artist*.
 
 <p align="center">
   <img src="./assets/divider.svg" width="100%">
@@ -55,16 +55,16 @@ Clean Architecture · MVI · MVVM · Modularization
 
 <p align="center">
   <a href="https://play.google.com/store/apps/details?id=com.deardhruv.velocihue" target="_blank" rel="noopener noreferrer">
-    <img src="./assets/veloci-hue-showcase.svg" width="100%" alt="VelociHue: Color Match Arcade - High-speed KMP × CMP reflex arcade (v0.1.9 Stable; v0.1.10 prepared) with 2.2× Overdrive surge & Android TV support">
+    <img src="./assets/veloci-hue-showcase.svg" width="100%" alt="VelociHue: Color Match Arcade - High-speed KMP × CMP reflex arcade (v0.1.13 Production; v0.1.14 in dev) with 2.2× Overdrive surge, redesigned menus & Android TV support">
   </a>
 </p>
 
 ### 🎮 [VelociHue: Color Match Arcade](https://play.google.com/store/apps/details?id=com.deardhruv.velocihue)
-*High-speed neon reflex arcade built natively with Kotlin Multiplatform and Compose Multiplatform for Android, iOS, and Android TV (`v0.1.9` Stable · `v0.1.10` prepared).*
+*High-speed neon reflex arcade built natively with Kotlin Multiplatform and Compose Multiplatform for Android, iOS, and Android TV (`v0.1.13` Production · `v0.1.14` in dev).*
 
-- **Overdrive & Lightspeed Surge**: Split-second RGB color-gate matching, reactive Overdrive gauge with 2.2× world speed surge, obstacle shattering, automatic diamond magnetism, 6-module interactive Pilot Academy, and a 29-achievement multi-tiered engine.
-- **Zero-Allocation 120 FPS Engine**: Hot-path canvas rendering with `rememberTextMeasurer`, cached gradients, system splash screen (`core-splashscreen:1.2.0`), and `:baselineprofile` module for silky-smooth 60 & 120 FPS gameplay.
-- **Adaptive Multi-Device & Offline Play**: Scales across phones, foldables, tablets, and 10-foot Android TV / Google TV with D-pad remote controls, offline run starts from Home, and 3 locales (EN, DE, ES).
+- **Redesigned UI, Overdrive & Arenas**: Unified 4-tab menu bar (Play, Shop, Progress, Options; rail on wide windows), custom gates for 3 arenas (Neon Glow, Deep Space, Cyberpunk), 2.2× Overdrive speed surge, live avatar preview, 6-step interactive tutorial, and a 29-achievement multi-tiered engine.
+- **Zero-Allocation 120 FPS & Battery Savings**: Hot-path canvas rendering with `rememberTextMeasurer`, cached gradients, ~60% lower GPU load on OnePlus 7 Pro, idle menu pause, system splash screen (`core-splashscreen:1.2.0`), and `:baselineprofile` module.
+- **Adaptive Multi-Device & Offline Play**: Hinge-aware layouts across phones, foldables, tablets, and 10-foot Android TV / Google TV with D-pad remote controls, offline run starts, gems & lives economy, optional Ad-Free billing (`play-billing:9.2.1`, built for Android), and full DE/ES translations.
 - **Hardened Cloud Sync & Compliance**: Conflict-free Cloud Firestore Schema v5 sync with 80 Firestore rules tests and legacy-save compatibility, Google Play Games / Game Center, native In-App Reviews with anti-ad guards, Google UMP consent (no ads on TV), iOS ATT / App Attest, and a 72% Kover coverage gate.
 - **Stack**: Kotlin `2.5.0` · Compose Multiplatform `1.13.0` · Material 3 `1.13.0` · Java `25` · Gradle `9.9.4` · AGP `9.5.3` · Target SDK `37` (Min `28`) · iOS Swift Packages (Firebase `13.3.0`, AdMob `13.13.0`).
 
@@ -81,7 +81,7 @@ Clean Architecture · MVI · MVVM · Modularization
 
 > **Distribution (18+):** Install Android builds (`v1.0.0` / `261227002`, ~102 MB R8-minified APK) via the [Firebase App Distribution invite](https://appdistribution.firebase.dev/i/a2446262425ddbc3) (`ai-playground-deardhruv`). Release hub & legal docs: [deardhruv.com/other/ai-playground/](https://deardhruv.com/other/ai-playground/). No longer available on Google Play. iOS (`18.2+`) is in active development.
 
-- **Multi-Engine Neural Runtimes**: Powered by `llama.cpp v1.2.0` (`b13368`, GGML `v1.3.0`) with ARM KleidiAI & NEON 4×4 kernels, dynamic Vulkan/OpenCL GPU routing, defensive `fork()` crash-isolation sandbox (3000ms watchdog), Google AI Edge `LiteRT 2.5.0` (`litert-ynnpack`) / `LiteRT-LM 0.21.0`, `stable-diffusion.cpp`, and Apple `MLX Swift` (`mlx-swift-lm` `2.31.3`) Metal GPU.
+- **Multi-Engine Neural Runtimes**: Powered by `llama.cpp v1.2.0` (`b13368`, GGML `v1.3.0`) with ARM KleidiAI & NEON 4×4 kernels, dynamic Vulkan/OpenCL GPU routing, defensive `fork()` crash-isolation sandbox (3000ms watchdog), Google AI Edge `LiteRT 2.5.0` (`litert-ynnpack`) / `LiteRT-LM 0.21.0`, `stable-diffusion.cpp`, and Apple `MLX Swift` (`mlx-swift-lm` `2.31.3`; `3.33.0` in `v1.0.1`) Metal GPU.
 - **Curated Image Studio & Provenance**: Local text-to-image synthesis restricted to curated SFW models (SD-Turbo, SD3 Medium, Bonsai Image Ternary 4B / FLUX.2-klein) with fail-closed dual pixel classifiers, visible `"AI Generated"` corner mark, and PNG/IPTC provenance metadata.
 - **Layered On-Device Safety (v1.0.0)**: Non-skippable **18+ age gate** with Play Age Signals `0.0.6`, on-device `Qwen3Guard-Gen-0.6B` classifier (Policy A3, `ADR-231`), runtime **Content safety** toggle (`ADR-232`, default `STRICT`, minors floor always on), **5,026-hash / 322-repo** SHA-256 import denylist, 1-tap in-app reporting, and proactive self-harm support card.
 - **Deep Reasoning, Documents & Privacy**: `<think>` thought trace streaming (Llama 3.2, Gemma 3, Qwen 2.5/3, DeepSeek-R1 Distill, Mistral, Phi-4 Mini, SmolVLM2), speculative turbo decoding (~2× speedup), pure KMP parsing for **25+ document formats**, `ACTION_PROCESS_TEXT`, smart clipboard pills, 11 locales (RTL ready), and opt-in-only diagnostics (`AD_ID` stripped).
@@ -96,13 +96,13 @@ Clean Architecture · MVI · MVVM · Modularization
 </p>
 
 ### 📺 [Open Store: TV Apps & Launcher](https://play.google.com/store/apps/details?id=com.deardhruv.openstore)
-*Fast, ad-free companion, smart app launcher, and storage health dashboard crafted exclusively for Android TV and Google TV (`v1.0.8` Build 15 on `tv:internal` / tagged on `main` · `v1.0.7` on `tv:production` · `v1.0.9` in dev).*
+*Fast, ad-free companion, smart app launcher, and storage health dashboard crafted exclusively for Android TV and Google TV (`v1.0.8` Build 15 live on Google Play Production · `v1.0.9` Build 16 in dev).*
 
 - **1-Click Play Store Gateway & Live Refresh**: Instant shortcut to launch the official Google Play Store on TV devices where it is hidden, paired with a debounced `PackageChangeObserver` (500ms) for live install/uninstall updates.
 - **Smart Launcher & Reorderable Favorites**: Home shelf pinning up to 6 favorites with **one-click Pin Mode**, **Move Left / Move Right** reordering, two-scan pruning safety, plus a full TV Apps Drawer with real-time D-pad search, persisted 3-way sorting, and bloatware hiding.
 - **Native Legal Reader & Transparent Privacy**: Removed in-app `WebView` in favor of a native Compose `LegalScreen` (saving ~35 MB PSS / ~80 MB RSS and 24 Binder IPC channels). **Zero ads**; uses Firebase Analytics (`AD_ID`) & Crashlytics with an in-app **Share Usage Data** opt-out toggle and selective Auto Backup (`openstore_preferences.xml` only).
-- **10-Foot Ergonomics, Memory & Performance**: Deterministic D-pad focus routing, press scale damping (`0.98f`), RTL traversal, coalesced `ON_RESUME` scans (ANR hardening), off-main-thread I/O, adaptive low-RAM engine (**57 MB PSS** standard / **52 MB PSS** low-RAM on 4K TV), 10 OLED dark themes, and 10 languages (RTL ready).
-- **Quality & Stack**: **250 unit tests** · Kotlin `2.5.0` · Java `25` · Gradle `9.9.4` · AGP `9.5.3` · Compose BOM `2026.12.00` · TV Material 3 `1.1.0` · Target SDK `37` (Min `24`).
+- **10-Foot Ergonomics, Memory & Performance**: Deterministic D-pad focus routing, press scale damping (`0.98f`), RTL traversal, coalesced `ON_RESUME` scans (ANR hardening), off-main-thread I/O, adaptive low-RAM engine (**44.1 MB PSS** / `654 ms` cold start in `v1.0.9` 1080p TV; **57.5 MB PSS** standard / **52.2 MB PSS** low-RAM in `v1.0.7` 4K TV), 10 OLED dark themes, and 10 languages (RTL ready).
+- **Quality & Stack**: **264 unit tests** · Kotlin `2.5.0` · Java `25` · Gradle `9.9.4` · AGP `9.5.3` · Compose BOM `2026.12.00` · TV Material 3 `1.1.0` · Target SDK `37` (Min `24`).
 
 <p align="center">
   <img src="./assets/divider.svg" width="100%">
@@ -112,6 +112,7 @@ Clean Architecture · MVI · MVVM · Modularization
 
 | Year | Talk | Where |
 |---|---|---|
+| **Nov 2026** | Prototyping & Production Hardening (Hands-on workshop: AI-assisted prototyping in Google AI Studio, repository-level architecture rules, R8 hardening & live Google Play deployment) | Rajkot 🇮🇳 |
 | **Dec 2025** | Jetpack Compose - Game-changing features (Navigation 3, Adaptive, Performance, Accessibility) | Surat 🇮🇳 |
 | **Nov 2025** | Android 17 Mandates - Adaptive Layouts across all form factors | Ahmedabad 🇮🇳 |
 | **Jun 2022** | What's New in Android 13 | Gandhinagar 🇮🇳 |
