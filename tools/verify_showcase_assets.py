@@ -125,11 +125,13 @@ def test_markdown_and_links():
     assert 'ghstats.dev' not in readme, "Broken ghstats.dev URL still present in README"
     print(" PASS: No broken ghstats.dev stats URL in README")
 
-    # Verify version touchpoints
-    assert 'v0.1.9' in readme, "Missing v0.1.9 in README"
+    # Verify version touchpoints & key profile milestones
+    assert 'v0.1.13' in readme, "Missing v0.1.13 in README"
     assert 'v1.0.0' in readme, "Missing v1.0.0 in README"
     assert 'v1.0.8' in readme, "Missing v1.0.8 in README"
-    print(" PASS: All 3 active release milestones explicitly documented in README")
+    assert 'Nov 2026' in readme, "Missing Nov 2026 DevFest workshop in README"
+    assert '9-part' in readme, "Missing 9-part Beyond the Model series count in README"
+    print(" PASS: All 3 active release milestones & speaking/series refs verified")
 
 def main():
     test_xml_validity()
